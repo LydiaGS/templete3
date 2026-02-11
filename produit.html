@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-shop — Produit</title>
+<link rel="stylesheet" href="./asset/css/styles.css">
+</head>
+<body>
+ <header class="topbar">
+    <div class="container inner">
+      <a class="brand" href="./boutique.html"><span class="mark">◎</span><span>Boutique</span></a>
+      <nav class="nav">
+         <a href="./index.html">Accueil</a>
+        <a href="./boutique.html">Boutique</a>
+        <a href="./produit.html">Produit</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+      <div class="right">
+        <a class="pill" href="./panier.html">Panier <strong>(<span id="cartCount">0</span>)</strong></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-box">
+        <p class="kicker">Fiche produit</p>
+        <h1>Nom du produit</h1>
+        <p class="lead">Page vierge : images, prix, description, variantes.</p>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div class="panel">
+        <div class="thumb" style="height:320px;">Image produit</div>
+        <p class="breadcrumb">Catégorie / Sous-catégorie</p>
+        <p class="hint">Zone galerie / miniatures (placeholder)</p>
+      </div>
+
+      <div class="panel">
+        <h2 style="margin:0 0 6px;">Détails</h2>
+        <p style="margin:0; color:var(--muted);">Description courte du produit (placeholder).</p>
+
+        <div style="margin-top:12px;">
+          <p class="price" style="font-size:22px; margin:0; font-weight:900;">€00.00</p>
+          <p class="hint">Stock / livraison (placeholder)</p>
+        </div>
+
+        <div class="qty">
+          <label style="margin:0; color:var(--muted);">Quantité</label>
+          <input type="number" min="1" value="1">
+        </div>
+
+        <div class="actions">
+          <button class="btn primary" data-add-to-cart>Ajouter au panier</button>
+          <a class="btn" href="panier.html">Voir panier</a>
+        </div>
+
+        <div style="margin-top:14px; border-top:1px solid var(--line); padding-top:14px;">
+          <p class="hint">Infos produit : matières, tailles, FAQ (placeholder).</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© <span id="year"></span> Boutique</div></footer>
+   <script src="./asset/javascripts/scripts.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-shop — Contact</title>
+ <link rel="stylesheet" href="./asset/css/styles.css">
+</head>
+<body>
+ <header class="topbar">
+    <div class="container inner">
+      <a class="brand" href="./boutique.html"><span class="mark">◎</span><span>Boutique</span></a>
+      <nav class="nav">
+         <a href="./index.html">Accueil</a>
+        <a href="./boutique.html">Boutique</a>
+        <a href="./produit.html">Produit</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+      <div class="right">
+        <a class="pill" href="./panier.html">Panier <strong>(<span id="cartCount">0</span>)</strong></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-box">
+        <p class="kicker">Support</p>
+        <h1>Contact</h1>
+        <p class="lead">Formulaire vide pour demandes clients (démo).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Écrire un message</h2>
+      <p>À connecter à un backend (email / CRM / API).</p>
+
+      <div class="panel">
+        <form id="contactForm">
+          <label>Nom
+            <input name="name" required placeholder="Votre nom">
+          </label>
+          <label>Email
+            <input name="email" type="email" required placeholder="vous@exemple.com">
+          </label>
+          <label>Message
+            <textarea name="message" rows="6" required placeholder="Votre message..."></textarea>
+          </label>
+
+          <div class="actions">
+            <button class="btn accent" type="submit">Envoyer</button>
+            <a class="btn" href="boutique.html">Retour boutique</a>
+          </div>
+
+          <p class="hint" id="hint" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© <span id="year"></span> Boutique</div></footer>
+   <script src="./asset/javascripts/scripts.js" defer></script></body>
+</html>
